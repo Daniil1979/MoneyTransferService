@@ -6,16 +6,7 @@ services:
     ports:
       - "5500:8080"
     volumes:
-      - ./transfers.log:/app/transfers.log
-    networks:
-      - cardnet
-
-  frontend:
-    image: nginx:alpine
-    volumes:
-      - ./frontend:/usr/share/nginx/html
-    ports:
-      - "80:80"
+      - ./resources:/app/resources
     networks:
       - cardnet
 

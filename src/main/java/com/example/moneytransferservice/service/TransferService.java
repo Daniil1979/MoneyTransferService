@@ -20,7 +20,7 @@ public class TransferService {
 
     private final Map<String, TransferRequest> pendingOperations = new ConcurrentHashMap<>();
     private final Map<String, String> operationCodes = new ConcurrentHashMap<>();
-    private static final String LOG_FILE = "transfers.log";
+    private static final String LOG_FILE = "resources/transfers.log";
     private static final DateTimeFormatter FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
 
     public OperationResponse initiateTransfer(TransferRequest request) {
